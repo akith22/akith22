@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="113" height="36" viewBox="0 0 113 36">
+<path fill="#151844" d="M5 0H108v3h3v2h2v26h-2v2h-3v3H5v-3H2v-2H0V5h2V3h3z"/>
+<path fill="#b3a0ff" d="M5 32H108v2H5z"/>
+<g transform="translate(11 10) scale(1.6)" shape-rendering="crispEdges">
+<path fill="#b3a0ff" d="M0 0h2v1h-2zM0 1h2v1h-2zM4 2h2v1h-2zM7 2h3v1h-3zM0 3h2v1h-2zM4 3h3v1h-3zM8 3h3v1h-3zM0 4h2v1h-2zM4 4h2v1h-2zM9 4h2v1h-2zM0 5h2v1h-2zM4 5h2v1h-2zM9 5h2v1h-2zM0 6h2v1h-2zM4 6h2v1h-2zM9 6h2v1h-2zM0 7h2v1h-2zM4 7h2v1h-2zM9 7h2v1h-2zM0 8h2v1h-2zM4 8h2v1h-2zM9 8h2v1h-2z"/>
+</g>
+<text x="39" y="23" fill="#fff5e1" font-family="Arial,Helvetica,sans-serif" font-weight="bold" font-size="15">LinkedIn</text>
+</svg>
