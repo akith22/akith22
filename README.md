@@ -2,83 +2,123 @@
   <img src="./assets/colombo.png" width="100%" alt="Akith De Silva — Full-stack developer. A coastal train passes Colombo at sunset." />
 </p>
 
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=500&color=22D3EE&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Akith+De+Silva;Software+Engineer;Full-Stack+Developer;Open+to+Internships" alt="Typing SVG" />
+</h1>
+
+<p align="center">
+  Computer Science undergrad at SLIIT, passionate about clean architecture &amp; secure, production-ready systems.
+</p>
+
 <p align="center">
   <a href="https://akithdev.vercel.app/"><img src="./assets/portfolio.svg" height="28" alt="Portfolio" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/akith-de-silva-957166317/"><img src="./assets/linkedin.svg" height="28" alt="LinkedIn" /></a>&nbsp;
-  <a href="mailto:akithdesilva626@gmail.com"><img src="./assets/email.svg" height="28" alt="Email Akith" /></a>
+  <a href="mailto:akithdesilva626@gmail.com"><img src="./assets/email.svg" height="28" alt="Email Akith" /></a>&nbsp;
+  <a href="https://github.com/akith22"><img src="https://img.shields.io/badge/GitHub-Follow-155E75?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub"/></a>
 </p>
 
-## <img src="./assets/star.svg" width="26" alt="" /> Hi, I'm Akith De Silva 👋
+## <img src="./assets/star.svg" width="26" alt="" /> About Me
 
-I'm a third-year Computer Science undergraduate at **SLIIT**, Sri Lanka, and a full-stack developer. I enjoy building web apps that are clean, secure and easy to maintain.
+- 🔭 Building robust systems with **Java, Spring Boot, REST APIs & JWT**
+- 🎨 Creating clean frontends using **React, TypeScript & modern CSS**
+- 🌱 Constantly learning & implementing secure authentication patterns
+- 🔍 Looking for **Software Engineering Internships**
 
-I'm currently looking for **open opportunities**.
+## <img src="./assets/terminal.svg" width="26" alt="" /> Tech Stack
 
-## <img src="./assets/box.svg" width="26" alt="" /> A bit more about me
+#### Languages
+<table align="center">
+  <tr>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=java" width="48" /><br/><b>Java</b>
+    </td>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=c" width="48" /><br/><b>C</b>
+    </td>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=cs" width="48" /><br/><b>C#</b>
+    </td>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=ts" width="48" /><br/><b>TypeScript</b>
+    </td>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=js" width="48" /><br/><b>JavaScript</b>
+    </td>
+  </tr>
+</table>
 
-- 🎓 Studying Computer Science at SLIIT
-- 💻 Full-stack developer who works across the frontend, backend, databases and testing
-- 🧰 Comfortable in Java, C#, TypeScript, JavaScript and C, and happy to pick up whatever a project needs
-- 🏗️ Interested in software architecture and clean code
-- 🔐 Interested in secure authentication and role-based access
-- 🤖 Exploring AI-assisted development and AI security
-- 🌴 Based in Sri Lanka
+#### Frontend
+<table align="center">
+  <tr>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=react" width="48" /><br/><b>React</b>
+    </td>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=html" width="48" /><br/><b>HTML</b>
+    </td>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=css" width="48" /><br/><b>CSS</b>
+    </td>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=vite" width="48" /><br/><b>Vite</b>
+    </td>
+  </tr>
+</table>
 
-## <img src="./assets/terminal.svg" width="26" alt="" /> Tech stack
+#### Backend & APIs
+<table align="center">
+  <tr>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=spring" width="48" /><br/><b>Spring</b>
+    </td>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=nodejs" width="48" /><br/><b>Node.js</b>
+    </td>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=express" width="48" /><br/><b>Express</b>
+    </td>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=dotnet" width="48" /><br/><b>ASP.NET</b>
+    </td>
+  </tr>
+</table>
 
-**Languages**<br/>
-<img src="https://img.shields.io/badge/Java-1F2937?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/TypeScript-1F2937?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
-<img src="https://img.shields.io/badge/C-1F2937?style=flat-square&logo=c&logoColor=white" alt="C"/>
-<img src="https://img.shields.io/badge/C%23-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="C#"/>
+#### Databases & Tools
+<table align="center">
+  <tr>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=mysql" width="48" /><br/><b>MySQL</b>
+    </td>
+    <td align="center" width="96" height="100">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" /><br/><b>MSSQL</b>
+    </td>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=git" width="48" /><br/><b>Git</b>
+    </td>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=postman" width="48" /><br/><b>Postman</b>
+    </td>
+    <td align="center" width="96" height="100">
+      <img src="https://skillicons.dev/icons?i=selenium" width="48" /><br/><b>Selenium</b>
+    </td>
+  </tr>
+</table>
 
-**Frontend**<br/>
-<img src="https://img.shields.io/badge/React-1F2937?style=flat-square&logo=react&logoColor=white" alt="React"/>
-<img src="https://img.shields.io/badge/HTML5-1F2937?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-1F2937?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
-<img src="https://img.shields.io/badge/Vite-1F2937?style=flat-square&logo=vite&logoColor=white" alt="Vite"/>
+> **Testing:** JUnit · xUnit · Pytest · Selenium · Playwright · Postman  
+> **Auth & Security:** JWT · Spring Security  
+> **Database Design:** RDBMS with MySQL & Microsoft SQL Server
 
-**Backend & APIs**<br/>
-<img src="https://img.shields.io/badge/Spring%20Boot-1F2937?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
-<img src="https://img.shields.io/badge/Spring%20Security-1F2937?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"/>
-<img src="https://img.shields.io/badge/ASP.NET%20Core-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core"/>
-<img src="https://img.shields.io/badge/Node.js-1F2937?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/Express-1F2937?style=flat-square&logo=express&logoColor=white" alt="Express"/>
-<img src="https://img.shields.io/badge/REST%20APIs-1F2937?style=flat-square" alt="REST APIs"/>
-<img src="https://img.shields.io/badge/JWT-1F2937?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+## <img src="./assets/folder.svg" width="26" alt="" /> GitHub Activity
 
-**Databases**<br/>
-<img src="https://img.shields.io/badge/MySQL-1F2937?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/PostgreSQL-1F2937?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/SQL%20Server-1F2937?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
-<img src="https://img.shields.io/badge/Supabase-1F2937?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"/>
-<img src="https://img.shields.io/badge/DbUp-1F2937?style=flat-square" alt="DbUp"/>
+<div align="center">
 
-**Testing**<br/>
-<img src="https://img.shields.io/badge/JUnit-1F2937?style=flat-square&logo=junit5&logoColor=white" alt="JUnit"/>
-<img src="https://img.shields.io/badge/xUnit-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="xUnit"/>
-<img src="https://img.shields.io/badge/Jest-1F2937?style=flat-square&logo=jest&logoColor=white" alt="Jest"/>
-<img src="https://img.shields.io/badge/Supertest-1F2937?style=flat-square" alt="Supertest"/>
-<img src="https://img.shields.io/badge/Pytest-1F2937?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"/>
-<img src="https://img.shields.io/badge/Playwright-1F2937?style=flat-square&logo=playwright&logoColor=white" alt="Playwright"/>
-<img src="https://img.shields.io/badge/Selenium-1F2937?style=flat-square&logo=selenium&logoColor=white" alt="Selenium"/>
-<img src="https://img.shields.io/badge/Postman-1F2937?style=flat-square&logo=postman&logoColor=white" alt="Postman"/>
+<img src="https://streak-stats.demolab.com?user=akith22&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=0EA5E9&currStreakLabel=22D3EE&sideLabels=06B6D4&dates=555&stroke=22D3EE" width="55%" alt="GitHub Streak" />
 
-**Tools & Practices**<br/>
-<img src="https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-<img src="https://img.shields.io/badge/Maven-1F2937?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven"/>
-<img src="https://img.shields.io/badge/Jira-1F2937?style=flat-square&logo=jira&logoColor=white" alt="Jira"/>
-<img src="https://img.shields.io/badge/IIS-1F2937?style=flat-square" alt="IIS"/>
-<img src="https://img.shields.io/badge/Agile%20Scrum-1F2937?style=flat-square" alt="Agile Scrum"/>
-<img src="https://img.shields.io/badge/Code%20Reviews-1F2937?style=flat-square" alt="Code Reviews"/>
+<br/>
 
-## 📫 Get in touch
+<img src="https://komarev.com/ghpvc/?username=akith22&color=06B6D4&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views"/>
 
-- Portfolio: [akithdev.vercel.app](https://akithdev.vercel.app/)
-- LinkedIn: [Akith De Silva](https://www.linkedin.com/in/akith-de-silva-957166317/)
-- Email: [akithdesilva626@gmail.com](mailto:akithdesilva626@gmail.com)
+</div>
 
 <p align="center">
   <img src="./assets/coast.svg" width="100%" alt="" />
