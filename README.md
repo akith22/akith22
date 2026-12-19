@@ -22,7 +22,7 @@
 - 🔭 Building robust systems with **Java, Spring Boot, REST APIs & JWT**
 - 🎨 Creating clean frontends using **React, TypeScript & modern CSS**
 - 🌱 Constantly learning & implementing secure authentication patterns
-- 🔍 Looking for **Software Engineering Internships**
+- 🔍 Looking for **opportunities**
 
 ## <img src="./assets/terminal.svg" width="26" alt="" /> Tech Stack
 
