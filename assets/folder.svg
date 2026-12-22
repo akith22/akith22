@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
 <g transform="translate(0 0) scale(1)" shape-rendering="crispEdges">
-<path fill="#171941" d="M1 1h6v1h-6zM0 2h1v1h-1zM7 2h1v1h-1zM0 3h1v1h-1zM8 3h7v1h-7zM0 4h1v1h-1zM15 4h1v1h-1zM0 5h1v1h-1zM3 5h13v1h-13zM0 6h1v1h-1zM2 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM2 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM15 8h1v1h-1zM0 9h1v1h-1zM2 9h1v1h-1zM15 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM15 10h1v1h-1zM0 11h1v1h-1zM2 11h1v1h-1zM15 11h1v1h-1zM0 12h1v1h-1zM2 12h1v1h-1zM15 12h1v1h-1zM1 13h14v1h-14z"/>
-<path fill="#b3a0ff" d="M1 2h6v1h-6zM1 3h1v1h-1zM7 3h1v1h-1zM1 4h1v1h-1zM1 5h1v1h-1zM1 6h1v1h-1zM3 6h11v1h-11zM1 7h1v1h-1zM14 7h1v1h-1zM1 8h1v1h-1zM3 8h11v1h-11zM1 9h1v1h-1zM3 9h11v1h-11zM1 10h1v1h-1zM3 10h11v1h-11zM1 11h1v1h-1zM3 11h11v1h-11zM14 12h1v1h-1z"/>
-<path fill="#eceaff" d="M2 3h5v1h-5zM14 6h1v1h-1zM3 7h11v1h-11z"/>
-<path fill="#666dda" d="M2 4h1v1h-1zM14 4h1v1h-1zM2 5h1v1h-1zM14 8h1v1h-1zM14 9h1v1h-1zM14 10h1v1h-1zM14 11h1v1h-1zM1 12h1v1h-1zM3 12h11v1h-11z"/>
-<path fill="#434499" d="M3 4h11v1h-11z"/>
+<path fill="#051D2B" d="M1 1h6v1h-6zM0 2h1v1h-1zM7 2h1v1h-1zM0 3h1v1h-1zM8 3h7v1h-7zM0 4h1v1h-1zM15 4h1v1h-1zM0 5h1v1h-1zM3 5h13v1h-13zM0 6h1v1h-1zM2 6h1v1h-1zM15 6h1v1h-1zM0 7h1v1h-1zM2 7h1v1h-1zM15 7h1v1h-1zM0 8h1v1h-1zM2 8h1v1h-1zM15 8h1v1h-1zM0 9h1v1h-1zM2 9h1v1h-1zM15 9h1v1h-1zM0 10h1v1h-1zM2 10h1v1h-1zM15 10h1v1h-1zM0 11h1v1h-1zM2 11h1v1h-1zM15 11h1v1h-1zM0 12h1v1h-1zM2 12h1v1h-1zM15 12h1v1h-1zM1 13h14v1h-14z"/>
+<path fill="#68EBC4" d="M1 2h6v1h-6zM1 3h1v1h-1zM7 3h1v1h-1zM1 4h1v1h-1zM1 5h1v1h-1zM1 6h1v1h-1zM3 6h11v1h-11zM1 7h1v1h-1zM14 7h1v1h-1zM1 8h1v1h-1zM3 8h11v1h-11zM1 9h1v1h-1zM3 9h11v1h-11zM1 10h1v1h-1zM3 10h11v1h-11zM1 11h1v1h-1zM3 11h11v1h-11zM14 12h1v1h-1z"/>
+<path fill="#CDFFF3" d="M2 3h5v1h-5zM14 6h1v1h-1zM3 7h11v1h-11z"/>
+<path fill="#12A097" d="M2 4h1v1h-1zM14 4h1v1h-1zM2 5h1v1h-1zM14 8h1v1h-1zM14 9h1v1h-1zM14 10h1v1h-1zM14 11h1v1h-1zM1 12h1v1h-1zM3 12h11v1h-11z"/>
+<path fill="#046679" d="M3 4h11v1h-11z"/>
 </g>
 </svg>

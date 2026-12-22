@@ -1,5 +1,13 @@
 <p align="center">
-  <img src="./assets/colombo.png" width="100%" alt="Akith De Silva — Full-stack developer. A coastal train passes Colombo at sunset." />
+  <img src="./assets/sigiriya.png" width="100%" alt="Akith De Silva — Full-stack developer. A leopard with glowing circuit markings rests above the forest near Sigiriya, Sri Lanka." />
+</p>
+
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=500&color=13B599&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Akith+De+Silva;Software+Engineer;Full-Stack+Developer;Open+to+Internships" alt="Hi, I'm Akith De Silva. Software Engineer, Full-Stack Developer. Open to Internships." />
+</h1>
+
+<p align="center">
+  Computer Science undergrad at SLIIT, passionate about clean architecture &amp; secure, production-ready systems.
 </p>
 
 <h1 align="center">
@@ -14,7 +22,11 @@
   <a href="https://akithdev.vercel.app/"><img src="./assets/portfolio.svg" height="28" alt="Portfolio" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/akith-de-silva-957166317/"><img src="./assets/linkedin.svg" height="28" alt="LinkedIn" /></a>&nbsp;
   <a href="mailto:akithdesilva626@gmail.com"><img src="./assets/email.svg" height="28" alt="Email Akith" /></a>&nbsp;
+<<<<<<< HEAD
+  <a href="https://github.com/akith22"><img src="https://img.shields.io/badge/GitHub-Follow-087B70?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub"/></a>
+=======
   <a href="https://github.com/akith22"><img src="https://img.shields.io/badge/GitHub-Follow-155E75?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub"/></a>
+>>>>>>> 640c1cc5711f8a4673b7dd50248f2c2ce2c28599
 </p>
 
 ## <img src="./assets/star.svg" width="26" alt="" /> About Me
@@ -112,14 +124,22 @@
 
 <div align="center">
 
+<<<<<<< HEAD
+<img src="https://streak-stats.demolab.com?user=akith22&theme=tokyonight&hide_border=true&background=041D29&ring=38F4BD&fire=FFBF51&currStreakLabel=38F4BD&sideLabels=8EEBD7&dates=B2CECF&stroke=38F4BD&sideNums=FFF0CE&currStreakNum=FFF0CE" width="55%" alt="GitHub Streak" />
+
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=akith22&color=087B70&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views"/>
+=======
 <img src="https://streak-stats.demolab.com?user=akith22&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=0EA5E9&currStreakLabel=22D3EE&sideLabels=06B6D4&dates=555&stroke=22D3EE" width="55%" alt="GitHub Streak" />
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=akith22&color=06B6D4&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views"/>
+>>>>>>> 640c1cc5711f8a4673b7dd50248f2c2ce2c28599
 
 </div>
 
 <p align="center">
-  <img src="./assets/coast.svg" width="100%" alt="" />
+  <img src="./assets/fireflies.svg" width="100%" alt="" />
 </p>
