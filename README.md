@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=30&amp;duration=3000&amp;pause=500&amp;color=13B599&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Hi%2C+I'm+Akith+De+Silva;Software+Engineer;Full-Stack+Developer;Open+to+Internships" alt="Hi, I'm Akith De Silva. Software Engineer, Full-Stack Developer. Open to Internships." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=30&amp;duration=3000&amp;pause=500&amp;color=13B599&amp;center=true&amp;vCenter=true&amp;width=800&amp;lines=Hi%2C+I'm+Akith+De+Silva;Software+Engineer;Full-Stack+Developer;Open+to+Internships" alt="Hi, I'm Akith De Silva. Software Engineer, Full-Stack Developer. Open to opportunities." />
 </h1>
 
 <p align="center">
